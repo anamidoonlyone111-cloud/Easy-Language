@@ -1,0 +1,33 @@
+words 11400 sents 9021
+  40/456 chunks, cache=1015, 4s
+  80/456 chunks, cache=2015, 6s
+  120/456 chunks, cache=3015, 7s
+  160/456 chunks, cache=4015, 8s
+  200/456 chunks, cache=5015, 9s
+  240/456 chunks, cache=6015, 10s
+  280/456 chunks, cache=7015, 11s
+  320/456 chunks, cache=8015, 11s
+  360/456 chunks, cache=9015, 12s
+  400/456 chunks, cache=10015, 13s
+  440/456 chunks, cache=11015, 14s
+words done 15s cache=11410
+  40/752 chunks, cache=11890, 3s
+  80/752 chunks, cache=12370, 5s
+  120/752 chunks, cache=12850, 7s
+  160/752 chunks, cache=13318, 8s
+  200/752 chunks, cache=13798, 11s
+  240/752 chunks, cache=14278, 12s
+  280/752 chunks, cache=14758, 14s
+  320/752 chunks, cache=15238, 15s
+  360/752 chunks, cache=15706, 17s
+  400/752 chunks, cache=16186, 18s
+  440/752 chunks, cache=16666, 20s
+  480/752 chunks, cache=17146, 21s
+  520/752 chunks, cache=17626, 22s
+  560/752 chunks, cache=18106, 23s
+  600/752 chunks, cache=18574, 24s
+  640/752 chunks, cache=19054, 25s
+  680/752 chunks, cache=19534, 27s
+  720/752 chunks, cache=20014, 28s
+sents done 30s cache=20395
+valid words 11394/11400 | valid sents 8908/9021
